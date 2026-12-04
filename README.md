@@ -1,32 +1,35 @@
 # CHCH Bus Tracker
-Know whether to stroll or sprint. Live bus departures for Christchurch stops.
+Live Christchurch bus departures that tell you when to leave for your stops.
 
 
-CHCH Bus Tracker shows live departures for the stops you actually use, and tells you at a glance whether you can stroll or need to run.
+CHCH Bus Tracker shows live departures for the stops you actually use, and tells you when to leave.
 
-Set your home stop and one other stop, pick the routes you care about, and the app does the rest. No account, no sign-up, no clutter.
+Save up to six stops, give each one a name and an icon, pick the routes you care about and set how long your walk takes. No account, no sign-up, no clutter.
 
-COLOUR-CODED COUNTDOWNS
-Every departure is colour-coded against your own walking time, which you set yourself:
+WHEN TO LEAVE
+The main card shows the next bus you can still catch and tells you what to do: "Leave in 7 min", "Go now" or "No Rush". Every departure is colour-coded against your own walking time:
 - Easy Stroll: you have time
 - Sprint or Regret: it's going to be close
 - Too Late: wait for the next one
 - No Rush: more than half an hour away
 
-LIVE BUS TRACKING
-Tap any departure to see where the bus actually is right now: the stop it's at or heading to, the stop it just left, and how many stops away it is from you. The bus's fleet number is shown on the card so you can tell at a glance whether the bus pulling in is yours.
+TRACK YOUR BUS
+Tap a live bus to follow it: how many stops away it is, the stop it just passed, where it's heading and whether it's running early or late. Keep the screen on while you wait, and it turns itself off when the bus leaves.
 
-BUILT FOR A REAL COMMUTE
-- Two saved locations, Home and Away, one tap apart
-- Show several routes at the same stop, not just one
+ALL YOUR STOPS
+- Up to six stops, one tap apart, each showing its state at a glance
+- Show several routes at the same stop
 - Search for stops by name or by stop number
-- Updates every 30 seconds
+- After the last bus, see when the next one is scheduled, even if that's tomorrow
 - Warns you when a holiday timetable is running
 - Tells you when live tracking is unavailable, rather than pretending times are real
+
+MADE TO FIT YOU
+Light or dark, or follow your phone. Four accent colours, and three text sizes that work with your phone's own font size.
 
 PRIVATE BY DESIGN
 No accounts. No advertising. No tracking. No location permission. Your stops and settings are saved on your phone and never uploaded. The app asks for one permission: internet access, so it can fetch departure times.
 
 Real-time and timetable information is sourced from Environment Canterbury's public transport open data, licensed under Creative Commons Attribution 4.0.
 
-CHCH Bus Tracker is an independent app. It is not affiliated with, endorsed by, or connected to Environment Canterbury or its public transport service MetroInfo. Times and services are shown for convenience only. Always allow extra time for your journey.
+CHCH Bus Tracker is an independent app. It is not affiliated with, endorsed by, or connected to Environment Canterbury or its public transport service. Times and services are shown for convenience only. Always allow extra time for your journey.
